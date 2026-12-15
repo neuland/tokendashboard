@@ -5,6 +5,8 @@ across AI providers (Claude Code, GitHub Copilot, OpenCode).
 
 ![The dashboard's overview page with key figures for tokens, CO₂ and cost and a history chart by provider (demo data)](docs/images/dashboard-overview.png)
 
+[![Green Software Landscape: AI Coding Agents](https://raw.githubusercontent.com/bundesverband-green-software/landscape/refs/heads/main/badges/ai-coding-agents.svg)](https://landscape.bundesverband-green-software.de)
+
 | Folder | What | Docs |
 | --- | --- | --- |
 | [`backend/`](backend/) | Ktor/Kotlin API with PostgreSQL | [README](backend/README.md), [CONTRIBUTING](backend/CONTRIBUTING.md) |
@@ -119,3 +121,4 @@ tag, not `1.1`, `1` or `latest`.
 
 MIT, see [LICENSE](LICENSE). The license does not cover the neuland name and logo, see
 [TRADEMARKS.md](TRADEMARKS.md). Security issues: see [SECURITY.md](SECURITY.md).
+
